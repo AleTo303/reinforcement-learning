@@ -1,4 +1,4 @@
-this enhanced version includes ongoing experiments implementing curriculum learning (multilevel learnings), individual Q_matrix and social learning
+this enhanced version includes ongoing experiments implementing curriculum learning (multilevel learning), individual Q_matrix and social learning
 
 the main idea is to create a model including social interactions and global rewards that are able to converge even in a highly dimensional state space
 
